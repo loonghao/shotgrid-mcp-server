@@ -41,7 +41,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Setup vx
-        uses: loonghao/vx@vx-v0.9.37
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Setup development environment
@@ -63,7 +63,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Setup vx
-        uses: loonghao/vx@vx-v0.9.37
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Setup development environment
